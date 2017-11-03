@@ -14,7 +14,7 @@ public void Execute(object parameter)
 
 ## Použití commandu s parametrem
 
-- Ukázka použití atributu **CommandParameter** pro předávání parametrů
+- Ukázka použití [RelayCommandu](https://github.com/ekral/A3AFW/blob/master/WpfAppCounter/RelayCommand.cs) atributu **CommandParameter** pro předávání parametrů
 ```c#
 <Button Content="Přičti 1" Command="{Binding CommandZmena}" CommandParameter="1" />
 
