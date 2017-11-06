@@ -21,8 +21,6 @@ public class RelayCommand : ICommand
     {
         _action?.Invoke();
     }
-    // dalsi kod
-}
 ```
 ```c#
 public class Data : ViewModelBase
@@ -38,8 +36,6 @@ public class Data : ViewModelBase
     {
         // Pridani noveho studenta
     }
-    // dalsi kod
-}
 ```
 ## Použití commandu s parametrem
 
