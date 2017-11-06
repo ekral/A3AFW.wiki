@@ -2,17 +2,25 @@
 
 ## Použití commandu bez parametru
 
-  - Ukázka zjednodušené verze [RelayCommandu](https://github.com/ekral/A3AFW/blob/master/WpfAppStudents/RelayCommand.cs), která jen volá metodu bez parametru pomocí delegáta.
+  - Následující příklady demonstrují na zkrácených ukázkách použití jednoduchého commandu bez parametru. Kompletní ukázku najdete v tomto [projektu](https://github.com/ekral/A3AFW/tree/master/WpfAppStudents). 
 
 ```XAML
 <Button Command="{Binding CommandNovyStudent}" Content="Vytvoř nového studenta"/>
 ```
 ```c#
-private Action _action;  
-
-public void Execute(object parameter)
+public class RelayCommand : ICommand
 {
-    _action?.Invoke();
+    private Action<object> _action;
+
+    public RelayCommand(Action<object> action
+    {
+        _action = action;
+    }
+
+    public void Execute(object parameter)
+    {
+        _action?.Invoke(parameter);
+    }
 }
 ```
 ```c#
