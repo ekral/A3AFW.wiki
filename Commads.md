@@ -10,16 +10,16 @@
 ```c#
 public class RelayCommand : ICommand
 {
-    private Action<object> _action;
+    private Action _action;
 
-    public RelayCommand(Action<object> action
+    public RelayCommand(Action action
     {
         _action = action;
     }
 
-    public void Execute(object parameter)
+    public void Execute()
     {
-        _action?.Invoke(parameter);
+        _action?.Invoke();
     }
 }
 ```
