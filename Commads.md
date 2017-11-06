@@ -39,7 +39,7 @@ public class Data : ViewModelBase
 ```
 ## Použití commandu s parametrem
 
-- Ukázka použití [RelayCommandu](https://github.com/ekral/A3AFW/blob/master/WpfAppCounter/RelayCommand.cs) atributu **CommandParameter** pro předávání parametrů
+- Následující příklady demonstrují na zkrácených ukázkách použití jednoduchého commandu s parametrem pomocí [RelayCommandu](https://github.com/ekral/A3AFW/blob/master/WpfAppCounter/RelayCommand.cs) a atributu **CommandParameter** pro předávání parametrů. Kompletní příklad včetně použití *CanChange* najdete v tomto [projektu](https://github.com/ekral/A3AFW/tree/master/WpfAppListOfNumbers).
 ```XAML
 <Button Content="Přičti 1" Command="{Binding CommandZmena}" CommandParameter="1" />
 ```
