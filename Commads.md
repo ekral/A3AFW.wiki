@@ -21,7 +21,7 @@ public class RelayCommand : ICommand
     {
         _action?.Invoke();
     }
-}
+    ...
 ```
 ```c#
 public class Data : ViewModelBase
