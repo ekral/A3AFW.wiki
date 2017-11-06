@@ -15,7 +15,22 @@ public void Execute(object parameter)
     _action?.Invoke();
 }
 ```
+```c#
+public class Data : ViewModelBase
+{
+    public RelayCommand CommandNovyStudent { get; set; }
 
+    public Data()
+    {
+        CommandNovyStudent = new RelayCommand(OnNovyStudent);
+    }
+
+    private void OnNovyStudent()
+    {
+        // Pridani noveho studenta
+    }
+}
+```
 ## Použití commandu s parametrem
 
 - Ukázka použití [RelayCommandu](https://github.com/ekral/A3AFW/blob/master/WpfAppCounter/RelayCommand.cs) atributu **CommandParameter** pro předávání parametrů
