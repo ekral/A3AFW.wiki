@@ -70,6 +70,12 @@ class Data : INotifyPropertyChanged
 
     private void Zmen(object param)
     {
-        // pricte cislo
+         if (param is string retezec)
+            {
+                if (int.TryParse(retezec, out int cislo))
+                {
+                    // zmena 
+                }
+            }
     }
 ```
