@@ -12,7 +12,7 @@ public class RelayCommand : ICommand
 {
     private Action _action;
 
-    public RelayCommand(Action action
+    public RelayCommand(Action action)
     {
         _action = action;
     }
@@ -44,10 +44,32 @@ public class Data : ViewModelBase
 <Button Content="Přičti 1" Command="{Binding CommandZmena}" CommandParameter="1" />
 ```
 ```c#
-private Action<object> _action;
-
-public void Execute(object parameter)
+public class RelayCommand : ICommand
 {
-    _action?.Invoke(parameter);
-}
+    private Action<object> _action;
+
+    public RelayCommand(Action<object> action)
+    {
+        _action = action;
+    }
+
+    public void Execute(object parameter)
+    {
+        _action?.Invoke(parameter);
+    }
+```
+```c#
+public class RelayCommand : ICommand
+{
+    private Action<object> _action;
+
+    public RelayCommand(Action<object> action)
+    {
+        _action = action;
+    }
+
+    public void Execute(object parameter)
+    {
+        _action?.Invoke(parameter);
+    }
 ```
