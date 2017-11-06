@@ -59,17 +59,17 @@ public class RelayCommand : ICommand
     }
 ```
 ```c#
-public class RelayCommand : ICommand
+class Data : INotifyPropertyChanged
 {
-    private Action<object> _action;
-
-    public RelayCommand(Action<object> action)
+    public RelayCommand CommandZmena { get; set; }
+     
+    public Data()
     {
-        _action = action;
+        CommandZmena = new RelayCommand(Zmen);
     }
 
-    public void Execute(object parameter)
+    private void Zmen(object param)
     {
-        _action?.Invoke(parameter);
+        // pricte cislo
     }
 ```
